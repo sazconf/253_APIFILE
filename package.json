@@ -1,0 +1,19 @@
+{
+  "name": "meeting12",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sazconf/253_APIFILE.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sazconf/253_APIFILE/issues"
+  },
+  "homepage": "https://github.com/sazconf/253_APIFILE#readme"
+}
